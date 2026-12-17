@@ -5,6 +5,8 @@ Beamer Color Theme Solarized
    :target: LICENSE
    :alt: License: GPL-3.0-or-later
 
+**Status: stable.** Works; rarely changes.
+
 A color theme for `Beamer
 <http://www.ctan.org/tex-archive/macros/latex/contrib/beamer/>`_ using
 the `Solarized <http://ethanschoonover.com/solarized>`_ palette, and
@@ -134,5 +136,10 @@ A dark background with yellow accents.
 
 .. image:: https://raw.github.com/jrnold/beamercolorthemesolarized/master/examples/example_yellow_dark-2.png
    :scale: 50%
+
+License
+===============
+
+GPL-3.0-or-later. See `LICENSE <LICENSE>`_.
 
 ..  LocalWords:  solarized
